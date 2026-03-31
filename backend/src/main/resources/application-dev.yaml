@@ -1,2 +1,2 @@
 payment:
-  min-amount: 100
+  min-amount: ${PAYMENT_MIN_AMOUNT:100}

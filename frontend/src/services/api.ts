@@ -1,8 +1,9 @@
 import type { PaymentPlan } from "../types/payment";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api";
 
 export const fetchPaymentPlans = async (amount: number): Promise<PaymentPlan[]> => {
     const response = await fetch(
-        `http://localhost:8080/api/payments?amount=${amount}`
+        `${API_URL}/payments?amount=${amount}`
     );
 
     if (!response.ok) {
